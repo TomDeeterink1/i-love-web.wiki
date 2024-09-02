@@ -37,6 +37,8 @@ Hoe ga ik mijn documentatie op orde krijgen deze sprint?
 
 ## Squad page
 
+[Link naar github issue](https://github.com/rutgerkock/your-tribe-for-life-squad-page/issues/1)
+
 ***
 
 # Bouwen
