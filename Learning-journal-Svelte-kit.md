@@ -46,5 +46,45 @@ _svelte api code_
 
 [Bron](https://svelte.dev/docs/svelte)
 
+### Note to self
 
-***
+Om een loading state te maken, kan je het object (in dit geval de person) en definitie van `null` geven. Hierdoor kan je wachten tot dat de data er is en er een if else van maken.
+
+_Voorbeeld code server_
+
+```js
+
+<script>
+    import { onMount } from 'svelte'; //import onmount
+  import { get } from 'svelte/store';
+
+    let person = null; 
+
+    const getapi = async () => {
+        const res = await fetch("https://fdnd.directus.app/items/person/14"); //api fetch
+        const data = await res.json(); //data fetch
+        console.log(data); //console log voor data retrieval
+        person = data.data; //verklaar de data aan het persoon person
+    }
+
+    // gebruik onmount om de functie uit te voeren
+    onMount(() => {
+        getapi();
+    });
+</script>
+
+```
+
+_svelte code_
+
+``` svelte
+
+{#if person} 
+    <!-- Als person data geladen is, laat dit zien -->
+    <h1>{person.name} {person.surname}</h1> 
+{:else}
+        <!-- Als person data aan het laden is, laat dit zien -->
+    <h1>Loading...</h1>
+{/if}
+
+```
