@@ -42,7 +42,7 @@ Dit doe ik op dit moment met Onmount, hiermee kan je makkelijker een functie(com
 
 ```
 
-_svelte install code_
+_svelte api code_
 
 [Bron](https://svelte.dev/docs/svelte)
 
