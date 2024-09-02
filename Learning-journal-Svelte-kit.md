@@ -1,5 +1,5 @@
 # Wat is sveltekit
-
+SvelteKit is een tool om websites en webapps te maken. Het is gebaseerd op Svelte, een eenvoudig en snel JavaScript-framework. Met SvelteKit kun je snel werkende websites bouwen, omdat het veel werk automatisch voor je doet, zoals het snel laden van pagina's. Het is geschikt voor zowel kleine als grote projecten.
 
 ## Installeren van sveltekit
 
