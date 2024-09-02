@@ -54,3 +54,6 @@ Hoe ga ik mijn documentatie op orde krijgen deze sprint?
 
 ## Squad page
 
+***
+
+# Svelte Leren
