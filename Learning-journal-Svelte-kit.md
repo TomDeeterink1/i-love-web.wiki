@@ -13,6 +13,7 @@ cd myapp
 npm install
 npm run dev
 ```
+[Bron](https://svelte.dev/docs/introduction)
 
 ## Data retrieval met svelte
 
@@ -43,7 +44,7 @@ Dit doe ik op dit moment met Onmount, hiermee kan je makkelijker een functie(com
 
 _svelte install code_
 
-[Bron](https://svelte.dev/docs/introduction)
+[Bron](https://svelte.dev/docs/svelte)
 
 
 ***
