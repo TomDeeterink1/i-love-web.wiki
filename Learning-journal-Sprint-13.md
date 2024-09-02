@@ -15,3 +15,10 @@ Hoe ga ik samenwerken binnen 1 project met svelte?
 **Vraag 3:**
 
 Hoe ga ik mijn documentatie op orde krijgen deze sprint?
+
+# Analyse / team
+
+## Team canvas
+
+<img width="909" alt="Schermafbeelding 2024-09-02 om 15 28 56" src="https://github.com/user-attachments/assets/623c4a39-1308-4a2c-b401-e0199c9b5dec">
+
