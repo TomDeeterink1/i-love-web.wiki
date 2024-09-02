@@ -31,14 +31,26 @@ Hoe ga ik mijn documentatie op orde krijgen deze sprint?
 
 # Ontwerpen
 
+## Profile card
+
+## Squad page
+
 ***
 
 # Bouwen
 
+## Profile card
+
+## Squad page
 ***
 # Integreren
+## Profile card
 
+## Squad page
 ***
 
 # Testen
+## Profile card
+
+## Squad page
 
