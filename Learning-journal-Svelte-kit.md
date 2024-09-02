@@ -46,7 +46,7 @@ _svelte api code_
 
 [Bron](https://svelte.dev/docs/svelte)
 
-### Note to self
+### Note 
 
 Om een loading state te maken, kan je het object (in dit geval de person) en definitie van `null` geven. Hierdoor kan je wachten tot dat de data er is en er een if else van maken.
 
@@ -86,5 +86,34 @@ _svelte code_
         <!-- Als person data aan het laden is, laat dit zien -->
     <h1>Loading...</h1>
 {/if}
+
+```
+
+
+***
+
+### Note 
+
+Het is interresant om te zien hoe je nu de geladen data kan aanroepen in ejs was dit als volgt: ` <%= person.surname %> ` , nu met svelte wordt dit met de volgende code aangeroepen `{person.surname}`.
+
+Dit werkt zowel als een `href` als een element zoals een `h1` .
+
+_Voorbeeld code_
+
+```svelte
+
+<picture class="desktop-image">
+        <source srcset="{person.avatar}?&format=webp" alt="tom" type="image/webp" width="109px" height="109px">
+        <img loading="lazy" src="{person.avatar}" alt="tom" width="109px" height="109px">
+     </picture>
+
+    <h1>{person.name} {person.surname}</h1> 
+
+    <p>{person.bio}</p>
+    <ul>
+        <li><a href="{person.github_handle}">Github</a></li>
+        <li><a href="{person.website}">Website</a></li>
+    </ul>
+    
 
 ```
