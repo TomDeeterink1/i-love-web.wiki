@@ -22,6 +22,8 @@ Hoe ga ik mijn documentatie op orde krijgen deze sprint?
 * **Dagen aanwezig:** Maandag, woensdag ,vrijdag.
 * **Communicatie:** Teams, Discord
 
+[Link naar github issue](https://github.com/rutgerkock/your-tribe-for-life-squad-page/issues/5)
+
 ## Team canvas
 
 <img width="909" alt="Schermafbeelding 2024-09-02 om 15 28 56" src="https://github.com/user-attachments/assets/623c4a39-1308-4a2c-b401-e0199c9b5dec">
