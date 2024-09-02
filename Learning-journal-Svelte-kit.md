@@ -14,6 +14,33 @@ npm install
 npm run dev
 ```
 
+## Data retrieval met svelte
+
+Het lijkt erop dat de data retrieval voor de persoonkaart gewoon in de `+page.svelte` kan.
+Dit doe ik op dit moment met Onmount, hiermee kan je makkelijker een functie(component) aanroepen.
+
+```js
+<script>
+    import { onMount } from 'svelte'; //import onmount
+  import { get } from 'svelte/store';
+
+    let person = {}; //verklaar person
+
+    const getapi = async () => {
+        const res = await fetch("https://fdnd.directus.app/items/person/14"); //api fetch
+        const data = await res.json(); //data fetch
+        console.log(data); //console log voor data retrieval
+        person = data.data; //verklaar de data aan het persoon person
+    }
+
+    // gebruik onmount om de functie uit te voeren
+    onMount(() => {
+        getapi();
+    });
+</script>
+
+```
+
 _svelte install code_
 
 [Bron](https://svelte.dev/docs/introduction)
