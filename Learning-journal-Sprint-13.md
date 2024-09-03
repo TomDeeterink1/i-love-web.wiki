@@ -39,6 +39,9 @@ Hoe ga ik mijn documentatie op orde krijgen deze sprint?
 
 ## Squad page
 
+<img width="976" alt="Schermafbeelding 2024-09-03 om 15 53 03" src="https://github.com/user-attachments/assets/edc28178-fb14-418f-a801-08cd3b70e16b">
+
+
 [Link naar github issue](https://github.com/rutgerkock/your-tribe-for-life-squad-page/issues/1)
 
 ***
