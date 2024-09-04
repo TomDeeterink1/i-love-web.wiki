@@ -20,6 +20,8 @@ npm run dev
 Het lijkt erop dat de data retrieval voor de persoonkaart gewoon in de `+page.svelte` kan.
 Dit doe ik op dit moment met Onmount, hiermee kan je makkelijker een functie(component) aanroepen.
 
+dit is de manier om het via de client side te renderen, om via de server te renderen is het handig om [deze instructions te lezen](https://github.com/fdnd-task/your-tribe-for-life-squad-page/blob/main/docs/INSTRUCTIONS.md)
+
 ```js
 <script>
     import { onMount } from 'svelte'; //import onmount
