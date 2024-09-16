@@ -138,3 +138,13 @@ Ik vond het interesant om deze 2 manieren te oefenen en te bestuderen.
 ### Note 16-9-24
 
 **Werken in 1 document (`page.svelte`)**
+
+Het werken in 1 document vindt ik een hele fijne manier van werken, zo heb je alle code die je nodig hebt gewoon in een file staan.
+
+**Een paar voordelen die ik heb gezien**
+
+* Je hoeft niet meer overal classes voor aan te maken, omdat de code van bijvoorbeeld css alleen voor deze pagina werkt zal dit niet andere elementen in de site gaan overschrijven.
+
+* Het is erg overzichtelijk om te werk te gaan in een document, zo houd je code netjes bij elkaar. Dit scheelt ernorm veel opzoek werk in super grote en complexe css bestanden.
+
+* Hoewel we hier nog niet mee bezig zijn, is het interessant om te bekijken hoe dit in zijn werk zou gaan met componenten. En hoe relatief makkelijk dit in te laden is over de hele site.
