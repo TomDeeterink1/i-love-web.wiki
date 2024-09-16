@@ -123,7 +123,7 @@ _Voorbeeld code_
 
 ### Note 16-9-24
 
-** Het inladen van server side data**
+**Het inladen van server side data**
 
 Tijdens de college's hebben we gezien en geoefend hoe het werk om server side content in te laden met directus. Eerder in mijn leerproces heb ik dit al eens gedaan via de client side. 
 
@@ -137,4 +137,4 @@ Ik vond het interesant om deze 2 manieren te oefenen en te bestuderen.
 
 ### Note 16-9-24
 
-** Werken in 1 document (`page.svelte`)**
+**Werken in 1 document (`page.svelte`)**
