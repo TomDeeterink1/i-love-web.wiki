@@ -152,4 +152,18 @@ Deze matrix3d is vooral te zien in de eerste state van mijn kaart, op hover gaat
 
 ***
 
+# MoSCoW planning
+
+MoSCoW-planning is een manier om te bepalen wat het belangrijkste is in een project, vooral als je weinig tijd of middelen hebt. Het helpt om te kiezen welke taken of functies als eerste moeten gebeuren.
+
+De letters in **MoSCoW** staan voor vier prioriteiten:
+
+1. **Must have**: Deze dingen zijn essentieel. Zonder dit faalt het project.
+2. **Should have**: Belangrijk, maar niet cruciaal. 
+3. **Could have**: Leuke extra’s. Fijn om te hebben, maar niet nodig.
+4. **Won't have**: Dit is nog niet van toepassing.
+
+Deze methode wordt veel gebruikt in **Agile** projecten.
+
+
 
