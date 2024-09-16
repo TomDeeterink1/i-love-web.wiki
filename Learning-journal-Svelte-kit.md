@@ -15,7 +15,7 @@ npm run dev
 ```
 [Bron](https://svelte.dev/docs/introduction)
 
-## Data retrieval met svelte
+## Data retrieval met svelte 6-9-24
 
 Het lijkt erop dat de data retrieval voor de persoonkaart gewoon in de `+page.svelte` kan.
 Dit doe ik op dit moment met Onmount, hiermee kan je makkelijker een functie(component) aanroepen.
@@ -48,7 +48,7 @@ _svelte api code_
 
 [Bron](https://svelte.dev/docs/svelte)
 
-### Note 
+### Note  8-9-24
 
 Om een loading state te maken, kan je het object (in dit geval de person) en definitie van `null` geven. Hierdoor kan je wachten tot dat de data er is en er een if else van maken.
 
@@ -94,7 +94,7 @@ _svelte code_
 
 ***
 
-### Note 
+### Note 9-9-24
 
 Het is interresant om te zien hoe je nu de geladen data kan aanroepen in ejs was dit als volgt: ` <%= person.surname %> ` , nu met svelte wordt dit met de volgende code aangeroepen `{person.surname}`.
 
@@ -119,3 +119,22 @@ _Voorbeeld code_
     
 
 ```
+***
+
+### Note 16-9-24
+
+** Het inladen van server side data**
+
+Tijdens de college's hebben we gezien en geoefend hoe het werk om server side content in te laden met directus. Eerder in mijn leerproces heb ik dit al eens gedaan via de client side. 
+
+Om server side data in te laden moet je eerst een paar stappen doorgaan om het werkend te krijgen. Vooral het installeren van de directus package en de juiste bestanden aanmaken vond ik een behoorlijke uitdaging.
+
+Uiteindelijk is het mij wel gelukt dit te doen met behulp van de tutorial en GPT 4.0.
+
+Ik vond het interesant om deze 2 manieren te oefenen en te bestuderen.
+
+***
+
+### Note 16-9-24
+
+** Werken in 1 document (`page.svelte`)**
