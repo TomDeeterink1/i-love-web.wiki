@@ -52,6 +52,76 @@ Hoe ga ik mijn documentatie op orde krijgen deze sprint?
 
 ## Profile card
 
+Bij het bouwen van de profile card heb ik gebruik gemaakt van een complexere css code dan normaal. Ik heb verschillende tranforms gebruikt, en met meerdere pseudo states een cool effect gemaakt.
+
+```css
+
+& .lightsaber1{
+                box-shadow: 40px 0px 20px  black;
+                transition: ease-in 0.4s;
+                position: absolute;
+                margin-top: -20px;
+                content: "";
+                height: 10px;
+                width: 48px;
+                border-radius: 2px;
+                background-color: red;
+                    &::before{
+                        border-radius: 2px;
+                    position: fixed;
+                    content: "";
+                    height: 12px;
+                    margin-top: -1px;
+                    margin-left: -2px;
+                    width: 50px;
+                    background-color: rgb(63, 63, 63);
+                    box-shadow: inset 0px 0px 5px rgb(19, 19, 19);
+                    }
+            }
+            & .lightsaber2{
+                box-shadow: 40px 0px 20px  black;
+                border-radius: 2px;
+                transition: ease-in 0.4s;
+                position: absolute;
+                margin-top: 20px;
+                content: "";
+                height: 10px;
+                width: 48px;
+                background-color: blue;
+                border-radius: 2px;
+                    &::before{
+                    position: fixed;
+                    border-radius: 2px;
+                    content: "";
+                    height: 12px;
+                    width: 50px;
+                    margin-top: -1px;
+                    margin-left: -2px;
+                    background-color: rgb(160, 160, 160);
+                    box-shadow: inset 0px 0px 5px rgb(19, 19, 19);
+                    }
+            }
+            &:hover{
+                transform: none;
+                cursor: pointer;
+                & .lightsaber1, .lightsaber2{
+                width: 300px;
+                transition: ease-in 0.4s;
+                }
+                & .lightsaber1{
+                    box-shadow: 40px 0px 20px  red;
+                    transform: rotate(25deg) translateY(92px);
+                    
+                }
+                & .lightsaber2{
+                    box-shadow: 40px 0px 20px blue;
+                    transform: rotate(-25deg) translateY(-92px);
+                }
+
+            }
+
+```
+
 ## Squad page
 [Link naar github issue](https://github.com/rutgerkock/your-tribe-for-life-squad-page/issues/3)
 ***
