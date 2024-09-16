@@ -170,3 +170,9 @@ Deze methode wordt veel gebruikt in **Agile** projecten.
 
 [Link naar team planning squadpage](https://github.com/users/rutgerkock/projects/7)
 
+## MoSCoW planning voor mijn profile card
+
+na vandaag ben ik toch begonnen met een planning voor mijn kaart. Eerst wist ik niet zeker of dit de moeite waard was, nu zie ik het als een goede manier om te oefenen met planningen.
+
+[Link naar eigen planning](https://github.com/users/TomDeeterink1/projects/7)
+
