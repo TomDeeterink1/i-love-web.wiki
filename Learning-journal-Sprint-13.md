@@ -15,7 +15,7 @@ Hoe ga ik mijn documentatie op orde krijgen deze sprint?
 ***
 
 
-# Analyse / team
+# Analyse / team 2/9/24
 
 ## Afspraken team
 
@@ -33,9 +33,9 @@ Hoe ga ik mijn documentatie op orde krijgen deze sprint?
 
 ***
 
-# Ontwerpen
+# Ontwerpen 
 
-## Profile card
+## Profile card 13/9/24
 
 Voor de profile card ben ik gewoon gaan coderen met een idee in mijn hoofd, een ontwerp maken is voor mij al snel erg statisch. Ik wilde proberen te zien wat er zou gebeuren als ik mijn gang zou gaan met allemaal soorten css. Daar is uiteindelijk een product uitgekomen wat eigenlijk praktisch nergens op slaat. Maar waar ik wel veel plezier in heb gehad om het te maken.
 
@@ -43,7 +43,7 @@ Ook heb ik heir een stuk geleerd over dat designs niet altijd helpen binnen een 
 
 Ik heb deze inspiratie op gedaan na de eerste We love Web voor dit jaar. Ik wilde meer proberen, zonder daar een direct plan voor te maken.
 
-## Squad page
+## Squad page 5/9/24
 
 <img width="976" alt="Schermafbeelding 2024-09-03 om 15 53 03" src="https://github.com/user-attachments/assets/edc28178-fb14-418f-a801-08cd3b70e16b">
 
@@ -56,7 +56,7 @@ Ik heb deze inspiratie op gedaan na de eerste We love Web voor dit jaar. Ik wild
 
 # Bouwen
 
-## Profile card
+## Profile card 15/9/24
 
 Bij het bouwen van de profile card heb ik gebruik gemaakt van een complexere css code dan normaal. Ik heb verschillende tranforms gebruikt, en met meerdere pseudo states een cool effect gemaakt.
 
@@ -142,7 +142,7 @@ Ik weet niet precies of dit een functie is die je in het bedrijfsleven veel zou 
 
 Deze matrix3d is vooral te zien in de eerste state van mijn kaart, op hover gaat deze namelijk weg.
 
-## Squad page
+## Squad page 9/9/24
 [Link naar github issue](https://github.com/rutgerkock/your-tribe-for-life-squad-page/issues/3)
 ***
 # Integreren
@@ -158,7 +158,7 @@ Deze matrix3d is vooral te zien in de eerste state van mijn kaart, op hover gaat
 
 ***
 
-# MoSCoW planning
+# MoSCoW planning 16/9/24
 
 MoSCoW-planning is een manier om te bepalen wat het belangrijkste is in een project, vooral als je weinig tijd of middelen hebt. Het helpt om te kiezen welke taken of functies als eerste moeten gebeuren.
 
