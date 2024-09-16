@@ -54,6 +54,8 @@ Hoe ga ik mijn documentatie op orde krijgen deze sprint?
 
 Bij het bouwen van de profile card heb ik gebruik gemaakt van een complexere css code dan normaal. Ik heb verschillende tranforms gebruikt, en met meerdere pseudo states een cool effect gemaakt.
 
+Door deze code gaan 2 lightsabers aan en maken ze een vechtende beweging naar elkaar toe. 
+
 ```css
 
 & .lightsaber1{
@@ -121,6 +123,18 @@ Bij het bouwen van de profile card heb ik gebruik gemaakt van een complexere css
             }
 
 ```
+
+**MAtrix3d**
+
+Ook heb ik in dit project voor het eerst gewerkt met `Matrix3D` . Dit vond ik een super interessante transform om mee te testen. 
+Ik weet niet precies of dit een functie is die je in het bedrijfsleven veel zou gebruiken, maar het is voor eigen creatieve projecten zeker leuk om te gebruiken.
+
+```css
+ transform: matrix3d(0.9958652, -0.0027093, 0, -0.13e-05, -0.019669, 0.704708, 0, -0.0008721, 0, 0, 1, 0, 0, 35, 0, 1);
+
+```
+
+Deze matrix3d is vooral te zien in de eerste state van mijn kaart, op hover gaat deze namelijk weg.
 
 ## Squad page
 [Link naar github issue](https://github.com/rutgerkock/your-tribe-for-life-squad-page/issues/3)
