@@ -166,4 +166,7 @@ De letters in **MoSCoW** staan voor vier prioriteiten:
 Deze methode wordt veel gebruikt in **Agile** projecten.
 
 
+## MoSCoW planning in ons team
+
+[Link naar team planning squadpage](https://github.com/users/rutgerkock/projects/7)
 
