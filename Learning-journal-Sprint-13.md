@@ -37,6 +37,12 @@ Hoe ga ik mijn documentatie op orde krijgen deze sprint?
 
 ## Profile card
 
+Voor de profile card ben ik gewoon gaan coderen met een idee in mijn hoofd, een ontwerp maken is voor mij al snel erg statisch. Ik wilde proberen te zien wat er zou gebeuren als ik mijn gang zou gaan met allemaal soorten css. Daar is uiteindelijk een product uitgekomen wat eigenlijk praktisch nergens op slaat. Maar waar ik wel veel plezier in heb gehad om het te maken.
+
+Ook heb ik heir een stuk geleerd over dat designs niet altijd helpen binnen een proces, soms moet je gewoon starten en kijken waar je strand.
+
+Ik heb deze inspiratie op gedaan na de eerste We love Web voor dit jaar. Ik wilde meer proberen, zonder daar een direct plan voor te maken.
+
 ## Squad page
 
 <img width="976" alt="Schermafbeelding 2024-09-03 om 15 53 03" src="https://github.com/user-attachments/assets/edc28178-fb14-418f-a801-08cd3b70e16b">
