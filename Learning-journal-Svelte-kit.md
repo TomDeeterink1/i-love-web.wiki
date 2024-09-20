@@ -148,3 +148,15 @@ Het werken in 1 document vindt ik een hele fijne manier van werken, zo heb je al
 * Het is erg overzichtelijk om te werk te gaan in een document, zo houd je code netjes bij elkaar. Dit scheelt ernorm veel opzoek werk in super grote en complexe css bestanden.
 
 * Hoewel we hier nog niet mee bezig zijn, is het interessant om te bekijken hoe dit in zijn werk zou gaan met componenten. En hoe relatief makkelijk dit in te laden is over de hele site.
+
+### Note 20-9-24
+
+**Werken in layouts**
+
+Met layouts kan je bijvoorbeeld headers overal laten voorkomen, deze werken erg handig als je een globale header wil. Ook kan je per pagina een sub-header toevoegen in een nieuwe layout.
+
+Door een layout succesvol te gebruiken scheelt dit extra css, en extra copy pasting van partials.
+
+Een layout eindig je altijd met een `<slot></slot>`
+
+[Bron](https://learn.svelte.dev/tutorial/layouts)
