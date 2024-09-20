@@ -148,6 +148,11 @@ Deze matrix3d is vooral te zien in de eerste state van mijn kaart, op hover gaat
 # Integreren
 ## Profile card
 
+Ik heb mijn profile card live gezet met hulp van vercel, dit heb ik met de squadpage niet kunnen doen. Dit omdat iemand anders deze issue had, ik vond het een fijne manier van live zetten en ik heb geen errors ondervonden.
+
+Ik heb hem ook live gezet met client side data retrieval, dit omdat ik dit graag wilde proberen binnen mijn eigen project.
+
+[Link naar profile card](https://your-tribe-for-life-profile-card-taupe.vercel.app/)
 ## Squad page
 ***
 
