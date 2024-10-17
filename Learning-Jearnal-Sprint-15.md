@@ -1,3 +1,14 @@
 # Choices
+In deze sprint maken wij een keuze in welk framework wij graag zouden ontdekken, en wat we hiervan vinden.
+
+## Persoonlijke doel
+
+De opdracht van deze sprint is om de site vanuit sveltekit volledig te herbouwen in een nieuw framework. Na 2 dagen over kopiëren en plakken heb ik nog niet zo heel veel geleerd, omdat mijn focus ligt op het product. Ik wil graag opnieuw beginnen, en echt een greep krijgen van de syntax, dan maar minder werk af.
 
 ## Framework
+
+Ik heb gekozen voor het framework NEXT.JS, dit omdat het verder bouwt op de principes van react. En het een nieuwe stap richting de toekomst is.
+
+## Notities
+
+Welke dingen ben ik tegen gekomen? Wat zijn de verschillen met bijvoorbeeld svelte?
