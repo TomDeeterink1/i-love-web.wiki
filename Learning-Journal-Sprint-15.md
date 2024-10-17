@@ -13,6 +13,10 @@ Ik heb gekozen voor het framework NEXT.JS, dit omdat het verder bouwt op de prin
 
 Welke dingen ben ik tegen gekomen? Wat zijn de verschillen met bijvoorbeeld svelte?
 
+
+***
+
+
 ### Function based html
 
 In Next.js, net als in React, wordt de UI meestal gemaakt met functiecomponenten. Elke pagina of component is een functie die JSX teruggeeft, een mix van HTML en JavaScript. Bijvoorbeeld:
@@ -27,3 +31,5 @@ export default function Home() {
 }
 
 ```
+
+***
