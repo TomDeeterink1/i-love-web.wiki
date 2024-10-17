@@ -37,3 +37,34 @@ export default function Home() {
 ```
 
 ***
+
+### CSS Aanroepen
+
+CSS aanroepen in NEXT.JS werkt net even anders dan een standaard html of in svelte. Doordat we de html in javascript schrijven, moeten de `class` atributen binnen een html element anders verwerkt worden
+
+**Voorbeeld met plain html**
+```html
+    <div>
+      <h1 class="hero-heading">Welkom bij Next.js</h1>
+    </div>
+
+```
+
+**Voorbeeld met JSX**
+
+```jsx
+export default function Home() {
+  return (
+    <div>
+      <h1 class= {styles.hero-heading}>Welkom bij Next.js</h1>
+    </div>
+  );
+}
+
+```
+
+**Conclusie**
+
+Zoals je in de voorbeelden ziet wordt in JSX de class name op de volgende manier aangeroepen: `class= {styles.hero-heading` , je roept dus eerst de `styles` aan en daarna pass de classname. De `styles` is bijvoorbeeld de `styles.css` die je als stylesheet gebruikt.
+
+***
