@@ -21,6 +21,10 @@
 
 ```
 
+
+***
+
+
 ## volledige datum functie
 
 ```js
@@ -57,3 +61,6 @@ function getSeason() {
 * Ik gebruik `getDate() om de exacte dag eruit te halen`
 
 Hier krijg ik dus vervolgens een exacte datum uit, die we in de volgende functie zullen gebruiken.
+
+
+***
