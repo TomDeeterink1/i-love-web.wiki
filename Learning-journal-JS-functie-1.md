@@ -95,3 +95,53 @@ Hier krijg ik dus vervolgens een exacte datum uit, die we in de volgende functie
 ### Wat doet de functie?
 
 De functie controleerd of de `day` uit de vorige functie gehaald is. Binnen een pebaald tijdframe past (maanden), hierna `returnt` de functie een waarde: lente, zomer , herfst of winter.
+
+
+***
+
+
+## Het doorgeven van waardes 
+
+Uiteindelijk willen we de kleuren binnen een tijdframe krijgen. Die worden door de vorige functie meegegeven, hier kunnen we vervolgens op een logische wijze elementen aan binden uit de site.
+
+```js
+function setHoverEffects(seasonColors, seasonShadows) {
+        const buttons = document.querySelectorAll(".season-button");
+        const heroitems = document.querySelectorAll(".hero, .about ,.acces");
+
+        heroitems.forEach((heroitem, index) => {
+            const backgroundcolor = seasonColors[index % seasonColors.length];
+
+            heroitem.style.backgroundColor = backgroundcolor;
+        })
+        buttons.forEach((button, index) => {
+            const hoverColor = seasonColors[index % seasonColors.length];
+            const hoverShadow = seasonShadows[index % seasonShadows.length];
+
+            // Set inline styles for hover effect
+            button.addEventListener("mouseover", () => {
+                button.style.backgroundColor = hoverColor;
+                button.style.boxShadow = hoverShadow;
+            });
+            button.addEventListener("mouseout", () => {
+                button.style.backgroundColor = ""; // Reset background
+                button.style.boxShadow = ""; // Reset shadow
+            });
+        });
+    }
+
+```
+
+### Wat doet deze functie?
+
+De functie zorgt ervoor dat op `:hover` de buttons een kleur krijgen die binnen de seizoenen passen. Waarom ik dit alleen op `:hover` doe, kan je lezen op de site.
+
+uit eindelijke call ik de functie.
+
+
+***
+
+
+## Wat nu?
+
+Hij werkt nog niet helemaal, dus ik moet weer verder rotzooien met de code :(.
