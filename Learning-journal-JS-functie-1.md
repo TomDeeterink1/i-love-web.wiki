@@ -57,8 +57,8 @@ function getSeason() {
 
 * Ik gebruik `new Date()` op de huidige datum op te halen, zou je hier bijvoorbeeld "08-23-25" neerzetten, krijg je die exacte datum. Let wel op: het zijn amerikaanse datums dus begin je met de maand.
 
-* Ik gebruik `getMonth()` om de maand te ontvangen, omdat de `getMonth`op nul begint, doe ik +1.
-* Ik gebruik `getDate() om de exacte dag eruit te halen`
+* Ik gebruik `getMonth()` om de maand te ontvangen, omdat de `getMonth` op nul begint, doe ik +1.
+* Ik gebruik `getDate()` om de exacte dag eruit te halen.
 
 Hier krijg ik dus vervolgens een exacte datum uit, die we in de volgende functie zullen gebruiken.
 
@@ -93,3 +93,5 @@ Hier krijg ik dus vervolgens een exacte datum uit, die we in de volgende functie
 
 
 ### Wat doet de functie?
+
+De functie controleerd of de `day` uit de vorige functie gehaald is. Binnen een pebaald tijdframe past (maanden), hierna `returnt` de functie een waarde: lente, zomer , herfst of winter.
