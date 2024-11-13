@@ -21,11 +21,9 @@
 
 ```
 
-## datum
+## volledige datum functie
 
-### Datum bepalen
-
-js```
+```js
 function getSeason() {
         const today = new Date();
         const month = today.getMonth() + 1; // Months are 0-based
@@ -44,9 +42,18 @@ function getSeason() {
 
 ```
 
-js```
+### Datum bepalen (detail)
+
+```js
         const today = new Date();
         const month = today.getMonth() + 1; // Months are 0-based
         const day = today.getDate();
 
 ```
+
+* Ik gebruik `new Date()` op de huidige datum op te halen, zou je hier bijvoorbeeld "08-23-25" neerzetten, krijg je die exacte datum. Let wel op: het zijn amerikaanse datums dus begin je met de maand.
+
+* Ik gebruik `getMonth()` om de maand te ontvangen, omdat de `getMonth`op nul begint, doe ik +1.
+* Ik gebruik `getDate() om de exacte dag eruit te halen`
+
+Hier krijg ik dus vervolgens een exacte datum uit, die we in de volgende functie zullen gebruiken.
