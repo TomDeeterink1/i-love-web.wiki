@@ -64,3 +64,32 @@ Hier krijg ik dus vervolgens een exacte datum uit, die we in de volgende functie
 
 
 ***
+
+
+## Bepalen of datum binnen een bepaalde maand valt
+
+```js
+ if ((month === 3 && day >= 21) || (month > 3 && month < 6) || (month === 6 && day <= 20)) {
+            return 'lente'; // Spring
+        } else if ((month === 6 && day >= 21) || (month > 6 && month < 9) || (month === 9 && day <= 20)) {
+            return 'zomer'; // Summer
+        } else if ((month === 9 && day >= 21) || (month > 9 && month < 12) || (month === 12 && day <= 20)) {
+            return 'herfst'; // Autumn
+        } else {
+            return 'winter'; // Winter
+        }
+```
+
+### Logical operators in deze functie
+
+* `If else` statement (om te filteren in opties).
+* `===` is strictly equal.
+* `&&` checked of beide truthy of falsy zijn.
+* `>=` groter dan of gelijk.
+* `>=` kleiner dan of gelijk.
+* `||` checkt of anderen of eentje ook goed is.
+* `>` groter dan.
+* `<` kleiner dan.
+
+
+### Wat doet de functie?
