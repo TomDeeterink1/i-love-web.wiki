@@ -21,12 +21,27 @@ Met container queries kan je gemakkelijk bepaalde elmenten responsive maken. Doo
    De query is gebaseerd op de inline- en blockafmetingen van de container. Dit zorgt ervoor dat de container wordt beperkt in lay-out, stijl en grootte
 
 2. Inline-size
+
    De query is gebaseerd op de inline-afmetingen van de container. Het past lay-out-, stijl- en inline-groottebeperkingen toe op het element.
  
 3. Normal
+
    Het element is geen querycontainer voor container-afmetingsqueries, maar blijft wel een querycontainer voor container-stijlqueries.
 
 [Bron](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries#using_container_queries)
+
+**Meetbare units**
+
+De container query heeft ook zijn eigen units om meet te meten, deze hebben allemaal een bepaalde waarde waar je vervolgens bijvoorbeeld de breedte of hoogte kan bepalen.
+
+_Verschillende units_
+
+1. `cqw` 1% van de breedte.
+2. `cqh ` 1% van de hoogte.
+3. `cqi` 1% van de inline grootte (horizontaal).
+4. `cqb` 1% van de grootte (verticaal).
+5. `cqmin` De kleinste waarde van `cqi` of `cqb`.
+6. `cqmax` De grooste waarde van `cqi` of `cqb`.
 
 **Hoe ga ik container queries toepassen?**
 
