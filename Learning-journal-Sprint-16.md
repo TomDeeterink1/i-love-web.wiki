@@ -14,6 +14,20 @@ Met container queries kan je gemakkelijk bepaalde elmenten responsive maken. Doo
 
 [Bron](https://web.dev/articles/new-responsive)
 
+**Soorten container type**
+
+1. Size
+   
+   De query is gebaseerd op de inline- en blockafmetingen van de container. Dit zorgt ervoor dat de container wordt beperkt in lay-out, stijl en grootte
+
+2. Inline-size
+   De query is gebaseerd op de inline-afmetingen van de container. Het past lay-out-, stijl- en inline-groottebeperkingen toe op het element.
+ 
+3. Normal
+   Het element is geen querycontainer voor container-afmetingsqueries, maar blijft wel een querycontainer voor container-stijlqueries.
+
+[Bron](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries#using_container_queries)
+
 **Hoe ga ik container queries toepassen?**
 
 Zeker bij de componenten waar ik forms gebruik of buttons. Zoals in de header of mobile menu, hier staan veel elementen die op deze manier erg  snel responsive gebouwd kunnen worden.
