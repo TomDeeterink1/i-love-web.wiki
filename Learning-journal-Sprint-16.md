@@ -8,6 +8,12 @@
 
 ## Wat wist ik nog niet?
 
+**Container queries**
+
+Met container queries kan je gemakkelijk bepaalde elmenten responsive maken. Doordat je een container bewerkt en niet de gehele pagina, kan je dingen zoals een button heel goed responsive maken. Dit allemaal op basis van hoeveel ruimte ze hebben.
+
+[Bron](https://web.dev/articles/new-responsive)
+
 **`@Container`**
 
 `@Container` is de qeury die je gebruikt om een container aan te roepen, verder heb je ook nog andere calls:
@@ -22,12 +28,6 @@ Binnen de `@Container` kan je verschillende logische keywords gebruiken om makke
 1. `And` gebruikt twee of meer opties.
 2. `or` gebruikt twee of meer opties.
 3. `not ` negeert de conditie.
-
-**Container queries**
-
-Met container queries kan je gemakkelijk bepaalde elmenten responsive maken. Doordat je een container bewerkt en niet de gehele pagina, kan je dingen zoals een button heel goed responsive maken. Dit allemaal op basis van hoeveel ruimte ze hebben.
-
-[Bron](https://web.dev/articles/new-responsive)
 
 **Soorten container type**
 
