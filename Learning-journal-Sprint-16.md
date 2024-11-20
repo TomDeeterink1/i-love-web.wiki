@@ -8,6 +8,21 @@
 
 ## Wat wist ik nog niet?
 
+**`@Container`**
+
+`@Container` is de qeury die je gebruikt om een container aan te roepen, verder heb je ook nog andere calls:
+
+1. `<container-name>`
+2. `<container-qeury`
+
+**Verchillende logische keywords**
+
+Binnen de `@Container` kan je verschillende logische keywords gebruiken om makkelijk aan te geven hoeveel verschillende soorten opties je wil meegeven aan de container qeury.
+
+1. `And` gebruikt twee of meer opties.
+2. `or` gebruikt twee of meer opties.
+3. `not ` negeert de conditie.
+
 **Container queries**
 
 Met container queries kan je gemakkelijk bepaalde elmenten responsive maken. Doordat je een container bewerkt en niet de gehele pagina, kan je dingen zoals een button heel goed responsive maken. Dit allemaal op basis van hoeveel ruimte ze hebben.
