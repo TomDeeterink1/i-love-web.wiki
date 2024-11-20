@@ -3,6 +3,8 @@
 
 [Article link](https://web.dev/articles/new-responsive)
 
+Tijdens de les heb ik verschillende dingen gehoord over een nieuwe manier van responsive layouts. Hier heb ik zelf nog een deep dive in gedaan. Ook heb ik dit vervolgens gedocumenteerd, zodat ik er meer van kan leren.
+
 
 ***
 
