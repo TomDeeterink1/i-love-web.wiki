@@ -7,6 +7,8 @@
 **_sad adjective (NOT HAPPY)_**
 
 <img width="261" alt="Schermafbeelding 2024-12-02 om 14 20 12" src="https://github.com/user-attachments/assets/44c83b01-f870-49b3-ba2f-7d2b44249a8c">
+<img width="249" alt="Schermafbeelding 2024-12-02 om 14 27 56" src="https://github.com/user-attachments/assets/997019d7-d437-4af8-84dd-a99cf0d5c8d2">
+
 
 [Link bron](https://oostblog.info/architectuur/brutalisme/)
 
