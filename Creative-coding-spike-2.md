@@ -36,6 +36,12 @@ Om deze hele pagina goed te krijgen heb ik zeker wel +- 20 uur nodig.
 * Clean css code schrijven **6 uur**.
 * Animaties maken **5 uur**
 
+## Eerste design
+
+<img width="688" alt="Schermafbeelding 2024-12-02 om 14 53 39" src="https://github.com/user-attachments/assets/9f289037-2f2b-42b8-af8a-0215c687c2cf">
+
+<img width="1085" alt="Schermafbeelding 2024-12-02 om 14 54 01" src="https://github.com/user-attachments/assets/c5732baf-17dc-4495-ac57-b93d0a8edae1">
+
 
 
 
