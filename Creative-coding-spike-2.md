@@ -36,17 +36,28 @@ Om deze hele pagina goed te krijgen heb ik zeker wel +- 20 uur nodig.
 * Clean css code schrijven **6 uur**.
 * Animaties maken **5 uur**
 
+
+***
+
+
 ## Eerste design
 
 <img width="688" alt="Schermafbeelding 2024-12-02 om 14 53 39" src="https://github.com/user-attachments/assets/9f289037-2f2b-42b8-af8a-0215c687c2cf">
 
 <img width="1085" alt="Schermafbeelding 2024-12-02 om 14 54 01" src="https://github.com/user-attachments/assets/c5732baf-17dc-4495-ac57-b93d0a8edae1">
 
+
+***
+
+
 ## HTML breakdown
 
 <img width="748" alt="Schermafbeelding 2024-12-02 om 15 11 57" src="https://github.com/user-attachments/assets/94a9cc3e-aee8-43db-8b8e-fde0bb513897">
 
 <img width="934" alt="Schermafbeelding 2024-12-02 om 15 12 14" src="https://github.com/user-attachments/assets/c6b21302-82c5-4fd8-b2cc-d9cbc1cda078">
+
+***
+
 
 ## CSS breakdown
 
@@ -55,5 +66,8 @@ Om deze hele pagina goed te krijgen heb ik zeker wel +- 20 uur nodig.
 <img width="796" alt="Schermafbeelding 2024-12-02 om 16 20 19" src="https://github.com/user-attachments/assets/8f537590-4138-4185-9150-e9724f0817d9">
 
 
+***
 
+
+## Full first design
 
