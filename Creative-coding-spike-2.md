@@ -12,9 +12,12 @@
 
 ### brutalist
 
+
 **_‘brutal’ en ‘brut’: ruw, rauw, onbewerkt._**
 
-<img width="286" alt="Schermafbeelding 2024-12-02 om 14 21 04" src="https://github.com/user-attachments/assets/b36315c4-0fe6-4725-ac4f-fa0b065db443">
+<img width="286" alt="Schermafbeelding 2024-12-02 om 14 21 04" src="https://github.com/user-attachments/assets/b36315c4-0fe6-4725-ac4f-fa0b065db443"><img width="218" alt="Schermafbeelding 2024-12-02 om 14 21 50" src="https://github.com/user-attachments/assets/f8df1a5e-4cd4-40c1-9896-7f062c6b88ec"><img width="209" alt="Schermafbeelding 2024-12-02 om 14 23 05" src="https://github.com/user-attachments/assets/17382284-d0e6-4051-8cf5-b1757e1a5a4c">
+
+
 
 [Link bron](https://oostblog.info/architectuur/brutalisme/)
 
