@@ -48,7 +48,11 @@ Om deze hele pagina goed te krijgen heb ik zeker wel +- 20 uur nodig.
 
 <img width="934" alt="Schermafbeelding 2024-12-02 om 15 12 14" src="https://github.com/user-attachments/assets/c6b21302-82c5-4fd8-b2cc-d9cbc1cda078">
 
+## CSS breakdown
 
+<img width="786" alt="Schermafbeelding 2024-12-02 om 16 20 00" src="https://github.com/user-attachments/assets/da750d31-56b9-4a1b-8f93-31ef5852665c">
+
+<img width="796" alt="Schermafbeelding 2024-12-02 om 16 20 19" src="https://github.com/user-attachments/assets/8f537590-4138-4185-9150-e9724f0817d9">
 
 
 
