@@ -70,4 +70,7 @@ Om deze hele pagina goed te krijgen heb ik zeker wel +- 20 uur nodig.
 
 
 ## Full first design
+![Schermafbeelding 2024-12-02 182057](https://github.com/user-attachments/assets/bac33d37-5af6-4ae3-8f32-2d0d5f50f2d8)
+![Schermafbeelding 2024-12-02 182118](https://github.com/user-attachments/assets/d27268ef-e6ef-4dac-abfe-14f159aa1862)
+
 
