@@ -24,6 +24,20 @@
 [Link bron](https://oostblog.info/architectuur/brutalisme/)
 
 
+## Tijdsinschatting
+
+Om deze hele pagina goed te krijgen heb ik zeker wel +- 20 uur nodig.
+
+### Taken
+
+* Design bepalen **2 uur**.
+* Breakdown Maken **1 uur**.
+* Clean html schrijven voor pagina **5 uur**.
+* Clean css code schrijven **6 uur**.
+* Animaties maken **5 uur**
+
+
+
 
 
 
