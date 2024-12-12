@@ -13,3 +13,11 @@ Ik wil mijn slide in menu een view transition geven. Wanneer het menu moet opene
 
 ![Schermafbeelding 2024-12-12 123339](https://github.com/user-attachments/assets/4145604b-8e21-4a0b-a2d6-8305360068eb)
 
+Tijdsinschatting
+Om deze hele pagina goed te krijgen heb ik zeker wel +- 20 uur nodig.
+
+### Taken
+Design bepalen 1 uur.
+Clean html schrijven voor pagina 0 uur.
+css schrijven 1 uur.
+Animaties maken 1 uur
