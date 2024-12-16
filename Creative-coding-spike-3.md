@@ -11,3 +11,8 @@
 <img width="305" alt="Schermafbeelding 2024-12-16 om 13 59 05" src="https://github.com/user-attachments/assets/23c27ff5-28a1-4957-b4d2-c0ea34cc2d58" />
 
 <img width="309" alt="Schermafbeelding 2024-12-16 om 14 00 00" src="https://github.com/user-attachments/assets/9926b508-be69-4994-9e83-39d1346d2c8f" />
+
+### design
+
+<img width="336" alt="Schermafbeelding 2024-12-16 om 14 15 54" src="https://github.com/user-attachments/assets/6222e94a-8be3-4b91-bb8f-892935eddb74" />
+
